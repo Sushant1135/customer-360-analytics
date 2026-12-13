@@ -6,7 +6,7 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 - Loads CRM and ERP files into a Bronze layer, cleans them in Silver and models a star schema in Gold
 - Analyses sales, customers and products with SQL
 
-![Architecture](docs/data_architecture.png)
+<img width="1544" height="912" alt="image" src="https://github.com/user-attachments/assets/dd724e25-e8f0-4c09-b491-78125805f1f2" />
 ![Data model](docs/data_model.png)
 
 ## Run on SQL Server
