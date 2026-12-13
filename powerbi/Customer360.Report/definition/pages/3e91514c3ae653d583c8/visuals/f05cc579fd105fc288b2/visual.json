@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "f05cc579fd105fc288b2",
+  "position": {
+    "x": 648,
+    "y": 16,
+    "z": 1,
+    "width": 616,
+    "height": 340,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "report_customers"
+                    }
+                  },
+                  "Property": "age_group"
+                }
+              },
+              "queryRef": "report_customers.age_group",
+              "nativeQueryRef": "age_group"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "report_customers"
+                    }
+                  },
+                  "Property": "Customer Sales"
+                }
+              },
+              "queryRef": "report_customers.Customer Sales",
+              "nativeQueryRef": "Customer Sales"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "report_customers"
+                  }
+                },
+                "Property": "Customer Sales"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales by age group'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

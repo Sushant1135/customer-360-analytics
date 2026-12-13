@@ -1,8 +1,8 @@
-relationship d570ff7e-8771-46a9-b4dc-2a79f9935d9b
+relationship 3d47b55f-d01d-480f-b3a4-3f11ee92bc8e
 	fromColumn: fact_sales.customer_key
 	toColumn: dim_customers.customer_key
 
-relationship a904820a-31a8-41fe-b7a6-cf4fc093107c
+relationship b058f2d7-3664-4a81-b6c3-cfc109c5b92c
 	fromColumn: fact_sales.product_key
 	toColumn: dim_products.product_key
 
