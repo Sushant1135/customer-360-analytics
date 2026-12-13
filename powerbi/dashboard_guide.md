@@ -1,15 +1,13 @@
-# Power BI dashboard (build in Power BI Desktop)
+# Power BI report (build in Power BI Desktop)
 
-1. Get data: the three gold tables (from SQL Server, or `data/gold/*.csv`) and `customer_segments.csv`.
-2. Relationships: `fact_sales[customer_key]` and `customer_segments[customer_key]` to `dim_customer`; `fact_sales[product_key]` to `dim_product`.
-3. Measures:
+Load `reports/gold.dim_customers.csv`, `gold.dim_products.csv`, `gold.fact_sales.csv`, `gold.report_customers.csv` and `gold.report_products.csv`.
+
+Relationships: `fact_sales`, `report_customers` to `dim_customers` on `customer_key`; `fact_sales`, `report_products` to `dim_products` on `product_key`.
 
 ```
-Total Sales = SUM(fact_sales[sales_amount])
-Total Profit = SUM(fact_sales[profit])
-Orders = DISTINCTCOUNT(fact_sales[order_id])
+Total Sales = SUM('gold fact_sales'[sales_amount])
+Orders = DISTINCTCOUNT('gold fact_sales'[order_number])
 Avg Order Value = DIVIDE([Total Sales], [Orders])
-Profit Margin = DIVIDE([Total Profit], [Total Sales])
 ```
 
-4. Pages: Overview (KPI cards, monthly sales line, sales by category and country); Customers (sales by segment, top 10 customers); Products (sales and margin by product).
+Pages: Overview (KPIs, sales over time, by category and country), Customers (segments, age groups), Products (performance segments, top and bottom products).

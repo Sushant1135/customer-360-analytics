@@ -10,11 +10,11 @@ from sklearn.metrics import silhouette_score
 from sklearn.preprocessing import StandardScaler
 
 root = Path(__file__).parent.parent
-sales = pd.read_csv(root / "data/gold/fact_sales.csv", parse_dates=["order_date"])
+sales = pd.read_csv(root / "reports/gold.fact_sales.csv", parse_dates=["order_date"]).dropna(subset=["order_date"])
 today = sales.order_date.max() + pd.Timedelta("1D")
 rfm = sales.groupby("customer_key").agg(
     recency=("order_date", lambda d: (today - d.max()).days),
-    frequency=("order_id", "nunique"),
+    frequency=("order_number", "nunique"),
     monetary=("sales_amount", "sum"),
 )
 X = StandardScaler().fit_transform(np.log1p(rfm))  # log reduces skew
@@ -34,7 +34,7 @@ rfm["segment"] = rfm.cluster.map(names)
 summary = rfm.groupby("segment")[["recency", "frequency", "monetary"]].mean().round(1)
 summary["customers"] = rfm.segment.value_counts()
 print(summary.sort_values("monetary", ascending=False))
-rfm.drop(columns="cluster").to_csv(root / "data/gold/customer_segments.csv")
+rfm.drop(columns="cluster").to_csv(root / "reports/ml_customer_segments.csv")
 
 fig, ax = plt.subplots(figsize=(7, 5))
 for name in names.values():
