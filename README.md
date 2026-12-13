@@ -5,7 +5,6 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 ## What this project does
 - Loads CRM and ERP files into a Bronze layer, cleans them in Silver and models a star schema in Gold
 - Analyses sales, customers and products with SQL
-- Segments customers with K-Means on Recency, Frequency and Monetary value
 
 ![Architecture](docs/data_architecture.png)
 ![Data model](docs/data_model.png)
@@ -20,17 +19,8 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 ## Reports
 `reports/` holds the gold tables and the customer and product reports.
 
-## Customer segmentation
-```
-pip install -r requirements.txt
-python ml/segmentation.py
-```
-K-Means on Recency, Frequency and Monetary value. Silhouette score is higher for more groups (0.457 at k=7, 0.411 at k=4); k=4 was chosen because it is easier to act on.
-
-![Segments](images/segments.png)
-
 ## Credits
-The datasets, documentation and base SQL scripts are from [Data With Baraa's](https://youtu.be/9GVqKuTVANE) SQL data warehouse and analytics projects. I added the K-Means segmentation, the Power BI guide and `scripts/analytics/14_extra_queries.sql`.
+The datasets, documentation and base SQL scripts are from [Data With Baraa's](https://youtu.be/9GVqKuTVANE) SQL data warehouse and analytics projects. I added the Power BI guide and `scripts/analytics/14_extra_queries.sql`.
 
 <details>
 <summary>License notice for that material</summary>
