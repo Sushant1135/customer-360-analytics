@@ -13,7 +13,7 @@ python ml/segmentation.py
 ```
 
 ## Run on SQL Server
-Run `sql/01_init.sql` to `sql/07_quality_checks.sql` in order. Edit the file paths in `02_bronze.sql` first.
+Run `sql/01_init.sql` to `sql/08_analysis.sql` in order. Edit the file paths in `02_bronze.sql` first.
 The scripts have been tested through the DuckDB translation, not yet on a SQL Server instance.
 
 ## Segmentation
