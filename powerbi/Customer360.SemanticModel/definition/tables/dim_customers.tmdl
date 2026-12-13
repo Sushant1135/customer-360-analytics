@@ -1,0 +1,61 @@
+table dim_customers
+
+	column customer_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	column customer_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column customer_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_number
+
+	column first_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: first_name
+
+	column last_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: last_name
+
+	column country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country
+
+	column marital_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: marital_status
+
+	column gender
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gender
+
+	column birthdate
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: birthdate
+
+	column create_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: create_date
+
+	partition dim_customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "gold.dim_customers.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"customer_key", Int64.Type}, {"customer_id", Int64.Type}, {"customer_number", type text}, {"first_name", type text}, {"last_name", type text}, {"country", type text}, {"marital_status", type text}, {"gender", type text}, {"birthdate", type date}, {"create_date", type date}}, "en-US")
+				in
+				    Typed

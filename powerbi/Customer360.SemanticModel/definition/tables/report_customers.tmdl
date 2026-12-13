@@ -1,0 +1,92 @@
+table report_customers
+
+	measure 'Customer Sales' = SUM(report_customers[total_sales])
+		formatString: #,0
+
+	measure 'Customer Count' = COUNTROWS(report_customers)
+		formatString: #,0
+
+	column customer_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	column customer_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_number
+
+	column customer_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_name
+
+	column age
+		dataType: double
+		summarizeBy: none
+		sourceColumn: age
+
+	column age_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_group
+
+	column customer_segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_segment
+
+	column last_order_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: last_order_date
+
+	column recency
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: recency
+
+	column total_orders
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_orders
+
+	column total_sales
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_sales
+
+	column total_quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_quantity
+
+	column total_products
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_products
+
+	column lifespan
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: lifespan
+
+	column avg_order_value
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: avg_order_value
+
+	column avg_monthly_spend
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: avg_monthly_spend
+
+	partition report_customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "gold.report_customers.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"customer_key", Int64.Type}, {"customer_number", type text}, {"customer_name", type text}, {"age", type number}, {"age_group", type text}, {"customer_segment", type text}, {"last_order_date", type date}, {"recency", Int64.Type}, {"total_orders", Int64.Type}, {"total_sales", Int64.Type}, {"total_quantity", Int64.Type}, {"total_products", Int64.Type}, {"lifespan", Int64.Type}, {"avg_order_value", Int64.Type}, {"avg_monthly_spend", Int64.Type}}, "en-US")
+				in
+				    Typed

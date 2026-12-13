@@ -48,3 +48,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 </details>
+
+## Power BI project
+Open `powerbi/Customer360.pbip` in Power BI Desktop, set the `DataFolder` parameter to your data folder, then click Refresh.

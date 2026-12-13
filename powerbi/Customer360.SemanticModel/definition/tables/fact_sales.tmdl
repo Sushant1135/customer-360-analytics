@@ -1,0 +1,75 @@
+table fact_sales
+
+	measure 'Total Sales' = SUM(fact_sales[sales_amount])
+		formatString: #,0
+
+	measure 'Orders' = DISTINCTCOUNT(fact_sales[order_number])
+		formatString: #,0
+
+	measure 'Customers' = DISTINCTCOUNT(fact_sales[customer_key])
+		formatString: #,0
+
+	measure 'Avg Order Value' = DIVIDE([Total Sales], [Orders])
+		formatString: #,0.00
+
+	column order_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_number
+
+	column product_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column customer_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	column order_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column shipping_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: shipping_date
+
+	column due_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: due_date
+
+	column sales_amount
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: sales_amount
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column price
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: price
+
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm
+		summarizeBy: none
+		sourceColumn: month
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "gold.fact_sales.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"order_number", type text}, {"product_key", Int64.Type}, {"customer_key", Int64.Type}, {"order_date", type date}, {"shipping_date", type date}, {"due_date", type date}, {"sales_amount", Int64.Type}, {"quantity", Int64.Type}, {"price", Int64.Type}}, "en-US"),
+				    WithMonth = Table.AddColumn(Typed, "month", each if [order_date] = null then null else Date.StartOfMonth([order_date]), type date)
+				in
+				    WithMonth

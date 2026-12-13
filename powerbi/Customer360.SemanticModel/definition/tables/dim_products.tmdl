@@ -1,0 +1,66 @@
+table dim_products
+
+	column product_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column product_id
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_number
+
+	column product_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column category_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category_id
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column subcategory
+		dataType: string
+		summarizeBy: none
+		sourceColumn: subcategory
+
+	column maintenance
+		dataType: string
+		summarizeBy: none
+		sourceColumn: maintenance
+
+	column cost
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cost
+
+	column product_line
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_line
+
+	column start_date
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: start_date
+
+	partition dim_products = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "gold.dim_products.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"product_key", Int64.Type}, {"product_id", Int64.Type}, {"product_number", type text}, {"product_name", type text}, {"category_id", type text}, {"category", type text}, {"subcategory", type text}, {"maintenance", type text}, {"cost", Int64.Type}, {"product_line", type text}, {"start_date", type date}}, "en-US")
+				in
+				    Typed
