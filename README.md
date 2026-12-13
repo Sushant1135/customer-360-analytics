@@ -19,6 +19,20 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 ## Reports
 `reports/` holds the gold tables and the customer and product reports.
 
+## Dashboard
+
+**Overview**
+
+![Overview](images/dashboard_overview.png)
+
+**Customers**
+
+![Customers](images/dashboard_customers.png)
+
+**Products**
+
+![Products](images/dashboard_products.png)
+
 ## Credits
 The datasets, documentation and base SQL scripts are from [Data With Baraa's](https://youtu.be/9GVqKuTVANE) SQL data warehouse and analytics projects. I added the Power BI guide and `scripts/analytics/14_extra_queries.sql`.
 
