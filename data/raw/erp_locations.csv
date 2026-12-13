@@ -1,0 +1,1501 @@
+customer_id,country
+1,Germany
+2,India
+3,India
+4,United States
+5,United States
+6,United States
+7,DE
+8,IN
+9,IN
+10,India
+11,DE
+12,Germany
+13,India
+14,US
+15,IN
+16,India
+17,IN
+18,United States
+19,US
+20,Germany
+21,US
+22,United States
+23,United States
+24,United States
+25,IN
+26,United States
+27,Germany
+28,United States
+29,India
+30,United States
+31,US
+32,IN
+33,
+34,IN
+35,India
+36,India
+37,United States
+38,Germany
+39,IN
+40,DE
+41,IN
+42,IN
+43,United States
+44,DE
+45,United States
+46,Germany
+47,
+48,India
+49,India
+50,India
+51,Germany
+52,DE
+53,United States
+54,IN
+55,India
+56,DE
+57,
+58,India
+59,India
+60,India
+61,IN
+62,India
+63,IN
+64,DE
+65,IN
+66,IN
+67,India
+68,US
+69,IN
+70,IN
+71,India
+72,DE
+73,United States
+74,India
+75,India
+76,India
+77,DE
+78,US
+79,IN
+80,IN
+81,United States
+82,United States
+83,India
+84,India
+85,IN
+86,United States
+87,United States
+88,DE
+89,United States
+90,India
+91,IN
+92,India
+93,United States
+94,Germany
+95,India
+96,India
+97,United States
+98,United States
+99,DE
+100,India
+101,US
+102,United States
+103,DE
+104,DE
+105,US
+106,US
+107,Germany
+108,IN
+109,IN
+110,United States
+111,DE
+112,India
+113,India
+114,US
+115,US
+116,US
+117,IN
+118,United States
+119,United States
+120,IN
+121,India
+122,
+123,India
+124,Germany
+125,DE
+126,United States
+127,India
+128,United States
+129,India
+130,United States
+131,India
+132,United States
+133,United States
+134,India
+135,India
+136,United States
+137,India
+138,India
+139,Germany
+140,US
+141,Germany
+142,IN
+143,
+144,Germany
+145,IN
+146,IN
+147,IN
+148,IN
+149,United States
+150,India
+151,United States
+152,India
+153,IN
+154,India
+155,Germany
+156,United States
+157,IN
+158,India
+159,India
+160,United States
+161,India
+162,United States
+163,IN
+164,India
+165,United States
+166,Germany
+167,India
+168,US
+169,India
+170,IN
+171,IN
+172,Germany
+173,United States
+174,India
+175,US
+176,DE
+177,US
+178,United States
+179,US
+180,DE
+181,IN
+182,IN
+183,DE
+184,IN
+185,United States
+186,India
+187,United States
+188,India
+189,US
+190,India
+191,India
+192,United States
+193,United States
+194,United States
+195,
+196,India
+197,United States
+198,IN
+199,Germany
+200,IN
+201,India
+202,Germany
+203,United States
+204,India
+205,US
+206,Germany
+207,India
+208,DE
+209,India
+210,India
+211,United States
+212,India
+213,India
+214,United States
+215,India
+216,United States
+217,United States
+218,India
+219,Germany
+220,India
+221,DE
+222,India
+223,US
+224,India
+225,United States
+226,India
+227,India
+228,Germany
+229,Germany
+230,
+231,India
+232,India
+233,IN
+234,IN
+235,US
+236,US
+237,US
+238,India
+239,IN
+240,United States
+241,IN
+242,DE
+243,India
+244,IN
+245,United States
+246,India
+247,
+248,IN
+249,India
+250,India
+251,India
+252,Germany
+253,India
+254,DE
+255,United States
+256,IN
+257,India
+258,IN
+259,United States
+260,Germany
+261,India
+262,Germany
+263,Germany
+264,IN
+265,India
+266,
+267,India
+268,India
+269,India
+270,Germany
+271,IN
+272,India
+273,IN
+274,DE
+275,India
+276,US
+277,IN
+278,India
+279,US
+280,United States
+281,IN
+282,United States
+283,Germany
+284,IN
+285,United States
+286,United States
+287,India
+288,DE
+289,IN
+290,India
+291,
+292,Germany
+293,Germany
+294,Germany
+295,Germany
+296,India
+297,
+298,DE
+299,DE
+300,Germany
+301,India
+302,India
+303,IN
+304,India
+305,DE
+306,United States
+307,IN
+308,IN
+309,DE
+310,India
+311,US
+312,IN
+313,India
+314,India
+315,US
+316,India
+317,DE
+318,India
+319,India
+320,United States
+321,India
+322,India
+323,Germany
+324,United States
+325,IN
+326,India
+327,
+328,DE
+329,United States
+330,United States
+331,United States
+332,IN
+333,IN
+334,United States
+335,United States
+336,US
+337,Germany
+338,India
+339,Germany
+340,DE
+341,IN
+342,United States
+343,Germany
+344,India
+345,Germany
+346,DE
+347,US
+348,IN
+349,Germany
+350,Germany
+351,Germany
+352,India
+353,US
+354,US
+355,Germany
+356,Germany
+357,India
+358,Germany
+359,IN
+360,United States
+361,India
+362,United States
+363,India
+364,DE
+365,DE
+366,India
+367,IN
+368,United States
+369,DE
+370,India
+371,IN
+372,IN
+373,DE
+374,DE
+375,India
+376,DE
+377,United States
+378,United States
+379,India
+380,IN
+381,IN
+382,India
+383,IN
+384,India
+385,India
+386,DE
+387,India
+388,United States
+389,India
+390,Germany
+391,IN
+392,United States
+393,United States
+394,IN
+395,DE
+396,India
+397,Germany
+398,India
+399,IN
+400,India
+401,US
+402,IN
+403,Germany
+404,IN
+405,India
+406,India
+407,US
+408,United States
+409,India
+410,United States
+411,IN
+412,India
+413,Germany
+414,India
+415,India
+416,United States
+417,India
+418,US
+419,DE
+420,United States
+421,DE
+422,United States
+423,IN
+424,Germany
+425,Germany
+426,US
+427,India
+428,Germany
+429,United States
+430,IN
+431,United States
+432,IN
+433,India
+434,Germany
+435,IN
+436,India
+437,India
+438,India
+439,United States
+440,US
+441,Germany
+442,India
+443,Germany
+444,United States
+445,United States
+446,India
+447,India
+448,US
+449,United States
+450,India
+451,United States
+452,India
+453,India
+454,United States
+455,Germany
+456,IN
+457,US
+458,United States
+459,India
+460,DE
+461,United States
+462,Germany
+463,
+464,United States
+465,India
+466,India
+467,United States
+468,
+469,India
+470,India
+471,United States
+472,India
+473,India
+474,US
+475,United States
+476,US
+477,DE
+478,IN
+479,US
+480,India
+481,India
+482,US
+483,United States
+484,US
+485,India
+486,US
+487,DE
+488,DE
+489,US
+490,IN
+491,United States
+492,DE
+493,United States
+494,US
+495,United States
+496,India
+497,India
+498,US
+499,
+500,
+501,India
+502,IN
+503,United States
+504,United States
+505,India
+506,DE
+507,India
+508,Germany
+509,India
+510,India
+511,India
+512,US
+513,United States
+514,US
+515,Germany
+516,IN
+517,IN
+518,DE
+519,IN
+520,United States
+521,United States
+522,United States
+523,India
+524,Germany
+525,India
+526,India
+527,United States
+528,Germany
+529,United States
+530,India
+531,
+532,
+533,Germany
+534,United States
+535,India
+536,United States
+537,United States
+538,United States
+539,United States
+540,Germany
+541,United States
+542,United States
+543,India
+544,India
+545,United States
+546,DE
+547,Germany
+548,US
+549,DE
+550,IN
+551,IN
+552,DE
+553,United States
+554,Germany
+555,Germany
+556,United States
+557,United States
+558,United States
+559,India
+560,United States
+561,Germany
+562,India
+563,DE
+564,United States
+565,Germany
+566,United States
+567,IN
+568,India
+569,IN
+570,IN
+571,United States
+572,United States
+573,United States
+574,India
+575,IN
+576,India
+577,United States
+578,India
+579,Germany
+580,United States
+581,DE
+582,India
+583,IN
+584,DE
+585,Germany
+586,India
+587,United States
+588,Germany
+589,Germany
+590,India
+591,IN
+592,IN
+593,India
+594,Germany
+595,Germany
+596,US
+597,US
+598,India
+599,India
+600,United States
+601,
+602,United States
+603,India
+604,India
+605,India
+606,United States
+607,Germany
+608,Germany
+609,Germany
+610,India
+611,DE
+612,India
+613,DE
+614,United States
+615,DE
+616,IN
+617,United States
+618,United States
+619,India
+620,India
+621,DE
+622,India
+623,India
+624,India
+625,India
+626,Germany
+627,DE
+628,India
+629,United States
+630,India
+631,IN
+632,India
+633,United States
+634,US
+635,Germany
+636,India
+637,India
+638,India
+639,United States
+640,India
+641,
+642,Germany
+643,Germany
+644,United States
+645,India
+646,United States
+647,India
+648,United States
+649,Germany
+650,India
+651,United States
+652,India
+653,India
+654,United States
+655,Germany
+656,US
+657,DE
+658,DE
+659,India
+660,India
+661,
+662,India
+663,Germany
+664,India
+665,India
+666,Germany
+667,United States
+668,United States
+669,United States
+670,India
+671,Germany
+672,India
+673,United States
+674,IN
+675,Germany
+676,India
+677,United States
+678,United States
+679,United States
+680,India
+681,
+682,India
+683,IN
+684,India
+685,India
+686,Germany
+687,India
+688,IN
+689,DE
+690,United States
+691,United States
+692,Germany
+693,India
+694,United States
+695,India
+696,India
+697,India
+698,DE
+699,IN
+700,DE
+701,IN
+702,Germany
+703,Germany
+704,India
+705,IN
+706,DE
+707,Germany
+708,India
+709,DE
+710,IN
+711,India
+712,India
+713,Germany
+714,IN
+715,United States
+716,India
+717,United States
+718,India
+719,DE
+720,United States
+721,IN
+722,India
+723,Germany
+724,
+725,
+726,India
+727,United States
+728,IN
+729,India
+730,DE
+731,Germany
+732,Germany
+733,United States
+734,IN
+735,DE
+736,IN
+737,India
+738,IN
+739,US
+740,Germany
+741,India
+742,United States
+743,
+744,US
+745,Germany
+746,IN
+747,Germany
+748,United States
+749,United States
+750,United States
+751,Germany
+752,India
+753,Germany
+754,India
+755,India
+756,Germany
+757,DE
+758,United States
+759,United States
+760,United States
+761,United States
+762,United States
+763,India
+764,DE
+765,India
+766,India
+767,India
+768,United States
+769,United States
+770,US
+771,
+772,US
+773,India
+774,United States
+775,United States
+776,United States
+777,India
+778,India
+779,US
+780,India
+781,IN
+782,Germany
+783,India
+784,India
+785,
+786,United States
+787,US
+788,India
+789,India
+790,IN
+791,Germany
+792,India
+793,United States
+794,
+795,Germany
+796,IN
+797,IN
+798,India
+799,India
+800,Germany
+801,IN
+802,Germany
+803,United States
+804,India
+805,India
+806,India
+807,India
+808,Germany
+809,United States
+810,US
+811,DE
+812,IN
+813,India
+814,IN
+815,IN
+816,United States
+817,Germany
+818,India
+819,India
+820,India
+821,US
+822,India
+823,India
+824,India
+825,United States
+826,Germany
+827,DE
+828,IN
+829,India
+830,United States
+831,India
+832,India
+833,Germany
+834,India
+835,India
+836,United States
+837,Germany
+838,India
+839,IN
+840,United States
+841,India
+842,India
+843,DE
+844,DE
+845,
+846,IN
+847,India
+848,Germany
+849,DE
+850,India
+851,Germany
+852,India
+853,United States
+854,United States
+855,IN
+856,
+857,
+858,India
+859,IN
+860,DE
+861,India
+862,IN
+863,India
+864,US
+865,IN
+866,United States
+867,IN
+868,India
+869,United States
+870,India
+871,India
+872,IN
+873,United States
+874,IN
+875,India
+876,IN
+877,India
+878,India
+879,Germany
+880,India
+881,India
+882,DE
+883,United States
+884,India
+885,IN
+886,India
+887,US
+888,India
+889,India
+890,IN
+891,India
+892,India
+893,India
+894,DE
+895,DE
+896,DE
+897,United States
+898,IN
+899,US
+900,United States
+901,United States
+902,United States
+903,IN
+904,India
+905,IN
+906,India
+907,Germany
+908,India
+909,India
+910,US
+911,United States
+912,Germany
+913,IN
+914,Germany
+915,US
+916,DE
+917,DE
+918,Germany
+919,IN
+920,United States
+921,
+922,IN
+923,IN
+924,IN
+925,IN
+926,
+927,United States
+928,IN
+929,IN
+930,IN
+931,India
+932,Germany
+933,United States
+934,DE
+935,India
+936,United States
+937,United States
+938,India
+939,DE
+940,DE
+941,United States
+942,India
+943,India
+944,Germany
+945,India
+946,IN
+947,United States
+948,India
+949,Germany
+950,
+951,Germany
+952,Germany
+953,Germany
+954,India
+955,India
+956,DE
+957,IN
+958,India
+959,India
+960,United States
+961,India
+962,United States
+963,IN
+964,Germany
+965,India
+966,India
+967,Germany
+968,United States
+969,India
+970,IN
+971,IN
+972,India
+973,Germany
+974,India
+975,Germany
+976,India
+977,Germany
+978,IN
+979,Germany
+980,IN
+981,US
+982,Germany
+983,United States
+984,India
+985,IN
+986,India
+987,IN
+988,DE
+989,United States
+990,Germany
+991,DE
+992,India
+993,India
+994,United States
+995,India
+996,India
+997,US
+998,
+999,DE
+1000,IN
+1001,United States
+1002,India
+1003,IN
+1004,IN
+1005,US
+1006,US
+1007,DE
+1008,India
+1009,Germany
+1010,India
+1011,US
+1012,India
+1013,India
+1014,United States
+1015,Germany
+1016,United States
+1017,India
+1018,United States
+1019,India
+1020,India
+1021,Germany
+1022,India
+1023,Germany
+1024,India
+1025,India
+1026,United States
+1027,India
+1028,DE
+1029,United States
+1030,India
+1031,United States
+1032,India
+1033,IN
+1034,India
+1035,United States
+1036,Germany
+1037,Germany
+1038,
+1039,IN
+1040,US
+1041,United States
+1042,US
+1043,US
+1044,
+1045,India
+1046,United States
+1047,United States
+1048,DE
+1049,India
+1050,
+1051,India
+1052,Germany
+1053,Germany
+1054,India
+1055,United States
+1056,India
+1057,United States
+1058,United States
+1059,IN
+1060,United States
+1061,India
+1062,United States
+1063,US
+1064,India
+1065,United States
+1066,Germany
+1067,Germany
+1068,United States
+1069,Germany
+1070,DE
+1071,India
+1072,IN
+1073,United States
+1074,India
+1075,Germany
+1076,India
+1077,United States
+1078,Germany
+1079,IN
+1080,India
+1081,IN
+1082,US
+1083,Germany
+1084,Germany
+1085,United States
+1086,IN
+1087,IN
+1088,IN
+1089,India
+1090,United States
+1091,United States
+1092,US
+1093,US
+1094,Germany
+1095,India
+1096,DE
+1097,US
+1098,United States
+1099,Germany
+1100,United States
+1101,United States
+1102,US
+1103,United States
+1104,IN
+1105,India
+1106,Germany
+1107,IN
+1108,US
+1109,Germany
+1110,Germany
+1111,IN
+1112,DE
+1113,Germany
+1114,India
+1115,United States
+1116,IN
+1117,IN
+1118,India
+1119,Germany
+1120,United States
+1121,US
+1122,India
+1123,
+1124,United States
+1125,India
+1126,India
+1127,India
+1128,United States
+1129,India
+1130,Germany
+1131,United States
+1132,United States
+1133,DE
+1134,United States
+1135,India
+1136,United States
+1137,India
+1138,India
+1139,
+1140,India
+1141,India
+1142,DE
+1143,IN
+1144,India
+1145,DE
+1146,United States
+1147,United States
+1148,India
+1149,Germany
+1150,United States
+1151,India
+1152,India
+1153,India
+1154,Germany
+1155,India
+1156,United States
+1157,
+1158,India
+1159,DE
+1160,India
+1161,India
+1162,United States
+1163,IN
+1164,US
+1165,Germany
+1166,India
+1167,IN
+1168,India
+1169,United States
+1170,United States
+1171,IN
+1172,Germany
+1173,DE
+1174,United States
+1175,India
+1176,India
+1177,India
+1178,IN
+1179,Germany
+1180,India
+1181,IN
+1182,IN
+1183,India
+1184,US
+1185,Germany
+1186,IN
+1187,Germany
+1188,IN
+1189,United States
+1190,Germany
+1191,Germany
+1192,US
+1193,United States
+1194,United States
+1195,India
+1196,India
+1197,United States
+1198,Germany
+1199,United States
+1200,United States
+1201,India
+1202,India
+1203,Germany
+1204,India
+1205,DE
+1206,United States
+1207,Germany
+1208,United States
+1209,Germany
+1210,United States
+1211,India
+1212,United States
+1213,United States
+1214,India
+1215,Germany
+1216,United States
+1217,India
+1218,United States
+1219,US
+1220,United States
+1221,IN
+1222,DE
+1223,
+1224,Germany
+1225,India
+1226,India
+1227,United States
+1228,IN
+1229,India
+1230,IN
+1231,United States
+1232,Germany
+1233,United States
+1234,United States
+1235,
+1236,US
+1237,India
+1238,DE
+1239,India
+1240,
+1241,India
+1242,DE
+1243,United States
+1244,India
+1245,United States
+1246,India
+1247,IN
+1248,Germany
+1249,IN
+1250,Germany
+1251,US
+1252,IN
+1253,Germany
+1254,United States
+1255,United States
+1256,India
+1257,US
+1258,India
+1259,Germany
+1260,Germany
+1261,United States
+1262,India
+1263,India
+1264,United States
+1265,India
+1266,Germany
+1267,United States
+1268,DE
+1269,India
+1270,IN
+1271,
+1272,IN
+1273,India
+1274,India
+1275,IN
+1276,
+1277,IN
+1278,India
+1279,Germany
+1280,India
+1281,India
+1282,
+1283,United States
+1284,India
+1285,IN
+1286,India
+1287,India
+1288,Germany
+1289,Germany
+1290,United States
+1291,US
+1292,India
+1293,US
+1294,Germany
+1295,India
+1296,United States
+1297,India
+1298,Germany
+1299,United States
+1300,India
+1301,United States
+1302,India
+1303,United States
+1304,India
+1305,India
+1306,IN
+1307,United States
+1308,India
+1309,United States
+1310,India
+1311,Germany
+1312,IN
+1313,India
+1314,US
+1315,IN
+1316,United States
+1317,Germany
+1318,Germany
+1319,DE
+1320,US
+1321,United States
+1322,Germany
+1323,DE
+1324,DE
+1325,IN
+1326,DE
+1327,IN
+1328,United States
+1329,
+1330,US
+1331,United States
+1332,DE
+1333,United States
+1334,India
+1335,Germany
+1336,India
+1337,India
+1338,
+1339,United States
+1340,Germany
+1341,India
+1342,United States
+1343,IN
+1344,United States
+1345,
+1346,IN
+1347,India
+1348,India
+1349,India
+1350,IN
+1351,India
+1352,India
+1353,India
+1354,India
+1355,United States
+1356,India
+1357,United States
+1358,India
+1359,India
+1360,India
+1361,United States
+1362,India
+1363,Germany
+1364,India
+1365,
+1366,India
+1367,IN
+1368,United States
+1369,India
+1370,India
+1371,United States
+1372,India
+1373,India
+1374,IN
+1375,India
+1376,US
+1377,DE
+1378,Germany
+1379,India
+1380,United States
+1381,DE
+1382,India
+1383,US
+1384,Germany
+1385,United States
+1386,India
+1387,India
+1388,United States
+1389,United States
+1390,IN
+1391,India
+1392,United States
+1393,India
+1394,IN
+1395,DE
+1396,India
+1397,India
+1398,India
+1399,US
+1400,IN
+1401,DE
+1402,
+1403,DE
+1404,Germany
+1405,Germany
+1406,IN
+1407,Germany
+1408,US
+1409,United States
+1410,IN
+1411,IN
+1412,US
+1413,India
+1414,United States
+1415,India
+1416,United States
+1417,United States
+1418,Germany
+1419,India
+1420,United States
+1421,IN
+1422,IN
+1423,Germany
+1424,IN
+1425,United States
+1426,India
+1427,IN
+1428,US
+1429,India
+1430,Germany
+1431,DE
+1432,US
+1433,Germany
+1434,United States
+1435,India
+1436,IN
+1437,US
+1438,US
+1439,Germany
+1440,Germany
+1441,Germany
+1442,India
+1443,US
+1444,United States
+1445,Germany
+1446,India
+1447,IN
+1448,India
+1449,United States
+1450,Germany
+1451,India
+1452,DE
+1453,
+1454,India
+1455,Germany
+1456,Germany
+1457,India
+1458,Germany
+1459,DE
+1460,India
+1461,India
+1462,United States
+1463,IN
+1464,DE
+1465,DE
+1466,United States
+1467,United States
+1468,United States
+1469,DE
+1470,IN
+1471,IN
+1472,IN
+1473,IN
+1474,India
+1475,IN
+1476,IN
+1477,India
+1478,India
+1479,United States
+1480,Germany
+1481,United States
+1482,Germany
+1483,United States
+1484,United States
+1485,India
+1486,
+1487,India
+1488,Germany
+1489,United States
+1490,IN
+1491,Germany
+1492,IN
+1493,India
+1494,India
+1495,India
+1496,India
+1497,DE
+1498,Germany
+1499,Germany
+1500,United States
