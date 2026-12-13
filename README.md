@@ -8,7 +8,8 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 
 <img width="1300" height="768" alt="image" src="https://github.com/user-attachments/assets/d96a2f77-026b-495e-864c-9d86a4b988a0" />
 
-![Data model](docs/data_model.png)
+<img width="1504" height="668" alt="image" src="https://github.com/user-attachments/assets/7c9e5bf5-3ff8-4e73-871c-59848ac862a2" />
+
 
 ## Run on SQL Server
 1. Run `scripts/init_database.sql`. **It drops any existing database named DataWarehouse.**
@@ -34,15 +35,14 @@ A SQL Server data warehouse (Bronze, Silver, Gold) that combines CRM and ERP dat
 
 ![Products](images/dashboard_products.png)
 
-## Credits
-The datasets, documentation and base SQL scripts are from [Data With Baraa's](https://youtu.be/9GVqKuTVANE) SQL data warehouse and analytics projects. I added the Power BI guide and `scripts/analytics/14_extra_queries.sql`.
+
 
 <details>
 <summary>License notice for that material</summary>
 
 MIT License
 
-Copyright (c) 2024-2025 Baraa Khatib Salkini
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
